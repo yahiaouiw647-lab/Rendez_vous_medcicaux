@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Rendez Vous Médicaux</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h2>Prise de rendez-vous médical</h2>
+            <form class="rvForm">
+                <label>Nom complet</label>
+                <input type="text" id="idNomC" placeholder="Entrez le nom complet ">
+
+                <label>Numéro de téléphone</label>
+                <input type="tel" id="idNum" placeholder="Entrez le numéro de téléphone ">
+
+                <label>Nom complet</label>
+                <input type="date" id="idDate">
+
+                <select id="spicialite">
+                    <option value="">--Choisissez une spécialité--</option>
+                </select>
+
+                <button type="button" id="btnAjouter">Ajouter</button>
+
+                <input type="text" id="idSearch" oninput="rechercher()" placeholder="Rechercher par nom ou spécialité...">
+            </form>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nom comoplt</th>
+                        <th>Telephone</th>
+                        <th>Specialite</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+
+                </tbody>
+            </table>
+        </div>
+    </body>
+    <script src="script.js"></script>
+</html>
